@@ -3,6 +3,7 @@ $ docker run -d --name some-ghost ghost
 
 -Next, you need to create the container. 
 -Create a new directory, like my_ghost, and then create a file for the container. The following is the container you need to configure to download Ghost. Make sure to copy it correctly or you will get an error message. 
+
 version: '3.1'
 
 services:
@@ -29,3 +30,4 @@ services:
 $docker-compose -f stack.yml up
 
 -Make sure to open whatever port you are using for Ghost to allow it though the firewall. In this case, it is 3268.
+-Next, you can go to the Ghost webpage with http://host-ip:3268
